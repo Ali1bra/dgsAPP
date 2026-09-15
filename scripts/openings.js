@@ -1,51 +1,39 @@
 const days = document.querySelector(".days");
 
-
-
-
-
-
-
-
-
-
-
-
-
 const createDays = [
     {
         day: "Mandag",
-        time: "Lukket",
-        time: "10.00 - 16.00",
+        time: "Lukket"
+    
     },
     {
         day: "Tirsdag",
         time: "Lukket",
-        time: "10.00 - 18.00",
+        time: "10.00 - 17.00"
     },
     {
         day: "Onsdag",
         time: "Lukket",
-        time: "10.00 - 18.00",
+        time: "10.00 - 17.00"
     },
     {
         day: "Torsdag",
         time: "Lukket",
-        time: "10.00 - 18.00",
+        time: "10.00 - 17.00"
     },
     {
         day: "Fredag",
         time: "Lukket",
-        time: "10.00 - 18.00",
+        time: "10.00 - 17.00"
     },
     {
         day: "Lørdag",
         time: "Lukket",
-        time: "10.00 - 16.00",
+        time: "10.00 - 15.00"
     },
     {
         day: "Søndag",
-        time: "Lukket",
+        time: "Lukket"
     }
 ]
 
